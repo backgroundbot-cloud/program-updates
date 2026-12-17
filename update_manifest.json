@@ -1,6 +1,6 @@
 {
-  "version": "3.6.0",
+  "version": "4.1.6",
   "download_url": "https://github.com/backgroundbot-cloud/program-updates/releases/download/v3.6.0/backend.exe",
   "sha256": "BDE71503F510C2427D0643A18EF2EF3DBB3B93B0BAC2A5AE11E7B4BA18524344",
-  "notes": "KURO BOT v3.6.0\n\n- Map recovery: after a map change, waits up to 20s for the map to return, rebuffs, and resumes by itself\n- Teleport to a VIP now only happens if the map doesn't return\n- Added Consumable 2\n- Added On reconnect ticks to choose which buffs are recast after a map change\n- Added Manual rebuff after interval (off by default, tick it if you don't use autobuff)"
+  "notes": "KURO BOT v4.1.6 /n added @autobuff to support 2x weekends"
 }
