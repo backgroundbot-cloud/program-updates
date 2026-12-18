@@ -1,6 +1,6 @@
 {
-  "version": "4.1.6",
-  "download_url": "https://github.com/backgroundbot-cloud/program-updates/releases/download/v4.1.6/backend.exe",
-  "sha256": "5A4BE668250AD1E50CAA2A393D5EE118A2D1D003EA47DF9672C2A26D1D576539",
-  "notes": "KURO BOT v4.1.6 /n added @autobuff to support 2x weekends"
+  "version": "4.2.1",
+  "download_url": "https://github.com/backgroundbot-cloud/program-updates/releases/download/v4.2.1/backend.exe",
+  "sha256": "4F3A38B0B9EF1B1909A44293D5FA426865AB12CB64D17F541794E4E223F2E76F",
+  "notes": "KURO BOT v4.2.1 /n added Microsoft Edge support (Should work for chrome/opera)"
 }
